@@ -1,0 +1,20 @@
+{
+  "app_name": "Gonya AI",
+  "version": "1.0",
+  "theme": "ottoman",
+  "language": "tr",
+  "notifications_enabled": true,
+  "save_chat_history": true,
+  "auto_clear_history_days": 30,
+  "developer": "Gonya AI Team",
+  "location": "Konya, Turkey",
+  "features": {
+    "nlp_enabled": true,
+    "analytics_enabled": true,
+    "theme_support": true,
+    "dialog_support": true
+  },
+  "supported_languages": ["Turkish"],
+  "supported_themes": ["ottoman", "dark", "default"],
+  "api_version": 1
+}
